@@ -1,0 +1,23 @@
+{
+  "name": "ca-seguridad-web",
+  "version": "1.0.0",
+  "description": "Sitio web corporativo de CA Seguridad — prevención de riesgos, seguridad industrial y seguridad privada integral.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs clean",
+    "build:flat": "node scripts/build.mjs flat",
+    "bundle": "node scripts/build.mjs flat && node scripts/bundle.mjs",
+    "start": "node scripts/build.mjs clean && node scripts/serve.mjs dist 5173",
+    "check": "node scripts/check.mjs dist",
+    "test": "node scripts/build.mjs clean && node scripts/check.mjs dist"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5"
+  },
+  "devDependencies": {
+    "@fontsource/inter-tight": "^5.0.0"
+  },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}
